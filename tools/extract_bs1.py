@@ -398,9 +398,9 @@ def extract_common_events(yaml_dir, out_dir):
 
 def write_index(out_dir, maps, counts, common_n):
     lines = [
-        "# BLACK SOULS（BS1）文本总索引",
+        "# BLACK SOULS EDEN（BS1 同人改版）文本总索引",
         "",
-        "本目录是从 BLACK SOULS（含 EDEN 版数据）中提取的全部剧情文本，按地图与数据库分类。",
+        "本目录是从本机 `BLACK SOULS EDEN`（同人改版）的 YAML 数据中提取的全部剧情文本，按地图与数据库分类。它不是 2017 年日文原版一代的文本。",
         "",
         f"- 地图数：{len(maps)}",
         f"- 公共事件（有文本）：{common_n}",
