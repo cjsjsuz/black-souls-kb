@@ -95,6 +95,7 @@ def render_commands(cmds):
     buf = []
     last_choices = []
     choice_lists = {}
+    pending_speaker = None
     for c in cmds:
         code = c["code"]
         p = c["params"]
@@ -102,6 +103,9 @@ def render_commands(cmds):
             flush(speaker, buf)
             buf = []
             speaker = p[0] if p else ""
+            if not speaker and pending_speaker:
+                speaker = pending_speaker
+            pending_speaker = None
             if not speaker:
                 speaker = None
         elif code == 401:
@@ -148,8 +152,16 @@ def render_commands(cmds):
             flush(speaker, buf)
             buf = []
             speaker = None
-            lines.append(f"*（注释）{clean_text(p[0] if p else '')}*")
-            lines.append("")
+            comment = clean_text(p[0] if p else "")
+            # Original BS1 uses a custom name-window plugin: a comment like
+            # "NW名前指定 兎騎士ルミラージ" sets the speaker for the next 101.
+            if comment.startswith("NW名前指定"):
+                name = comment[len("NW名前指定") :].strip()
+                if name:
+                    pending_speaker = name
+            else:
+                lines.append(f"*（注释）{comment}*")
+                lines.append("")
         elif code == 117:
             flush(speaker, buf)
             buf = []

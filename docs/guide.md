@@ -2,22 +2,22 @@
 
 ## 1. 数据来源
 
-### BS1：`BLACK SOULS EDEN`
+### BS1：原版《BLACK SOULS》的公开英文翻译数据
 
-本机安装目录中的 `Game.ini` 写着 `Title=BlacksoulsEden`，数据由 MTool 导出为 YAML，放在 `YAML/` 下：
+来源：[IsraelSGarcia/black-souls-database](https://github.com/IsraelSGarcia/black-souls-database) 的 `original-data/bs1/mv-converted/`。这是原版《BLACK SOULS》的 RPG Maker 数据（RPG Maker VX Ace 数据转换为 MV 风格的 JSON），包含：
 
-- `Map001.yaml` – `Map097.yaml`：地图与事件（97 张）
-- `MapInfos.yaml`：地图名与父子关系
-- `CommonEvents.yaml`：公共事件
-- `Actors.yaml` / `Classes.yaml` / `Items.yaml` / `Weapons.yaml` / `Armors.yaml` / `Skills.yaml` / `Enemies.yaml` / `States.yaml` / `Troops.yaml` / `Animations.yaml` / `System.yaml`
+- `Map001.json` – `Map150.json`：150 张地图与事件
+- `MapInfos.json`：地图名与父子关系
+- `CommonEvents.json`：公共事件
+- `Actors.json` / `Classes.json` / `Items.json` / `Weapons.json` / `Armors.json` / `Skills.json` / `Enemies.json` / `States.json` / `Troops.json` / `Animations.json` / `System.json`
 
-该版本是同人改版/后日谈式作品：包含一代主线（失落帝国、五魔姬、仙度瑞拉、莉耶芙），也带有后日谈性质的小镇、海边、图书馆之梦等追加内容，并出现了诺登、梅贝尔等续作角色。**本库将其作为 BS1 的文本来源，不保证与 2017 年日文原版逐字一致；原版 BS1 的完整逐句文本不在本库。**
+该数据集是**英文翻译版**：事件对话与多数道具/技能说明为英文，部分地图名（`MapInfos`）、武器名、系统词条保留日文原文。它对应的是原版 BS1 的内容，不是手机里的 `BLACK SOULS EDEN` 同人改版；本库**不使用** EDEN 文本。本库没有取得原版中文版的全文数据。
 
 ### BS2：`BLACK SOULS II Full Ver.`
 
 原始文件为 `Game.rgss3a`（700 MB）。解包后得到 `Data/` 下 425 个文件，其中地图 410 张、数据库与脚本若干。数据自带中文翻译；地图名、开关名、变量名多为日文原文。
 
-两个来源都不是官方英文/中文脚本，而是游戏运行时实际使用的数据，因此文本与游戏内所见一致。
+两个来源都不是官方脚本，而是游戏运行时使用的数据；BS1 是英文翻译数据，BS2 是自带中文翻译的数据。
 
 ## 2. 事件指令与渲染规则
 
@@ -48,7 +48,7 @@ RPG Maker VX Ace 的事件由指令列表组成。提取器只关心显示类指
 ```
 docs/texts/bs1/
   README.md            文本索引（地图表 + 数据库链接）
-  maps/001-镇.md       每张地图一个文件
+  maps/010-聖森.md      每张地图一个文件
   common-events.md     公共事件
   database/
     actors.md          角色（名称、别称、说明、简介）
@@ -64,7 +64,7 @@ docs/texts/bs1/
     system.md          系统文本（属性、用语、开关/变量名）
 ```
 
-BS2 结构相同，但地图名是日文原文，地图行会额外列出 `显示名`、`地图备注`（备注中可能带有 `<色調>` 等脚本标记）。BS2 的敌群战斗台词最多（479 个敌群有文本），这是 Boss 台词的主要来源之一。
+BS1 的地图名来自 `MapInfos`（日文），`显示名` 是地图 JSON 里的英文 `displayName`；正文是英文翻译。BS2 结构相同，但地图名是日文原文、显示名是中文，正文为中文；BS2 的敌群战斗台词最多（479 个敌群有文本），这是 Boss 台词的主要来源之一。
 
 ## 4. BS2 的 `Game.rgss3a` 解包
 
@@ -84,20 +84,20 @@ RGSS3A 是 RPG Maker VX Ace 的资源包格式。解包步骤（实现见 [tools
 
 - **不含脚本文本**：RPG Maker 的 `Scripts.rvdata2` 中硬编码的系统提示、菜单文字大部分没有进入事件指令，因此不在本库中。BS2 的脚本数据为二进制压缩，未单独提取。
 - **不含图片/音频中的文字**：CG、立绘、音频不提取。
-- **未翻译的名称**：BS1 的说话人名字（如 `メアリー`、`三月兎`）和 BS2 的地图名/开关名是日文，未做统一替换，便于与数据源核对。
+- **未翻译的名称**：BS1 的地图名（如 `聖森`）、部分武器名与系统词条仍是日文；BS2 的地图名、开关名、变量名是日文，未做统一替换，便于与数据源核对。
 - **重复文本**：同一段对话可能因多个事件页、条件分支或公共事件调用重复出现；本库按数据原样保留，没有全局去重。
 - **动态文本**：`\n[1]`、`\v[...]` 等替换码保留原样，实际显示会随角色名和变量变化。
-- **版本差异**：BS1 的 EDEN 版本与日文原版可能在后日谈、追加角色与部分名字上不同；本库只整理本机数据。
+- **版本差异**：BS1 使用公开的英文翻译数据；BS2 使用本机 `Full Ver.` 中文数据。不同汉化/翻译版本的用词可能不同。
 
 ## 6. 重新生成与校验
 
-依赖：Python 3.10+、`PyYAML`、`rubymarshal`。
+依赖：Python 3.10+、`rubymarshal`（读取 BS2 的 `rvdata2`）。
 
 ```bash
-pip install pyyaml rubymarshal
+pip install rubymarshal
 
-# BS1
-python3 tools/extract_bs1.py --yaml-dir "/path/to/BLACK SOULS EDEN/YAML" \
+# BS1（先把 IsraelSGarcia/black-souls-database 的 original-data/bs1/mv-converted/ 放到本地）
+python3 tools/extract_bs1.py --data-dir "/path/to/original-data/bs1/mv-converted" \
   --out docs/texts/bs1 --json _work/bs1.json
 
 # BS2
@@ -115,5 +115,6 @@ python3 tools/extract_bs2.py --data-dir /tmp/bs2_data/Data \
 - [萌娘百科 · BLACK SOULS II](https://moegirl.icu/zh-my/BLACK_SOULS_II)
 - [Black Souls 攻略 Wiki（atwiki）](https://w.atwiki.jp/iniminimanimo/)
 - [Reko Wiki · BLACKSOULS](https://rekowiki.org/wiki/BLACKSOULS)
+- [IsraelSGarcia/black-souls-database](https://github.com/IsraelSGarcia/black-souls-database)：BS1 原版数据的英文翻译/转换版
 - [yuegu7800/black-souls](https://github.com/yuegu7800/black-souls)：一代 Steam 中文版玩家百科
 - NGA、百度贴吧等玩家讨论与攻略

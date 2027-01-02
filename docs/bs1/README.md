@@ -8,7 +8,6 @@
 - [主要人物](characters.md)
 - [结局](endings.md)
 - [解析](analysis.md)
-- [EDEN 版说明](eden.md)：本库 BS1 文本的实际来源
 - [BS1 全文索引](../texts/bs1/README.md)
 
 ## 一句话设定
@@ -17,9 +16,9 @@
 
 ## 阅读提醒
 
-1. **本库的 BS1 文本不是日文原版游戏的数据**，而是本机安装的 `BLACK SOULS EDEN` 同人改版的 YAML 导出。它保留了失落帝国、五魔姬、仙度瑞拉等一代要素，同时加入了小镇、冒险者公会、后日谈图书馆之梦与续作角色。
-2. 本页的剧情、人物与结局，以原版《BLACK SOULS》为准（主要依据萌娘百科与玩家百科的实测记录），并会在涉及 EDEN 版时单独注明。
-3. 原版一代的全部文本目前**没有**逐句收进本库；`docs/texts/bs1/` 是 EDEN 版全文。区别见 [EDEN 版说明](eden.md)。
+1. **本库的 BS1 全文来自原版《BLACK SOULS》的公开数据**：`IsraelSGarcia/black-souls-database` 的 `original-data/bs1/mv-converted/`，共 150 张地图。它是**英文翻译版**（对话英文，部分地图名/武器名/系统名保留日文），不是手机里的 `BLACK SOULS EDEN` 同人改版。
+2. 本页的剧情、人物与结局，以原版《BLACK SOULS》为准（主要依据萌娘百科与玩家百科的实测记录）；正文里的对话用本库英文数据核对。
+3. 本库没有取得原版中文全文数据；如果你手上有中文版数据，可以放进 `--data-dir` 重跑 `tools/extract_bs1.py`。
 4. 涉及 R-18 与全部剧透。
 
 ## 原版速览
@@ -42,4 +41,4 @@
 - [yuegu7800/black-souls](https://github.com/yuegu7800/black-souls)：一代 Steam 中文版的实测百科（结局、个人结局、触发条件）
 - [Reko Wiki · BLACKSOULS](https://rekowiki.org/wiki/BLACKSOULS)
 - [Black Souls 攻略 Wiki](https://w.atwiki.jp/iniminimanimo/)
-- 本机 `BLACK SOULS EDEN` 的 YAML 文本（仅用于 EDEN 版内容）
+- [IsraelSGarcia/black-souls-database](https://github.com/IsraelSGarcia/black-souls-database)：**本库 BS1 全文来源**（原版数据的英文翻译/转换版）

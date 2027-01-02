@@ -1,286 +1,286 @@
 # 武器
 
-> 来自游戏数据库（RPG Maker VX Ace）的文本字段，去除空白条目。
+> 来自 `original-data/bs1/mv-converted/*.json` 的文本字段，去除空白条目。英文名称/说明与日文残留并存，按数据原样保留。
 
-## #1 手斧
-
-**名称**
-
-手斧
-
-**说明**
-
-采伐用的小型斧头。
-
-## #2 战斧
+## #1 ハンドアクス
 
 **名称**
 
-战斧
+ハンドアクス
 
 **说明**
 
-战斗用的双刃斧。
+伐採に使う小型の斧。
 
-## #3 月牙战斧
+## #2 バトルアクス
 
 **名称**
 
-月牙战斧
+バトルアクス
 
 **说明**
 
-刃像月牙一样战斧。
+戦闘用に作られた両刃の斧。
 
-## #4 秘银斧
+## #3 バルディッシュ
 
 **名称**
 
-秘银斧
+バルディッシュ
 
 **说明**
 
-用魔法金属秘银制成的斧头。
+三日月型の刃をもつ戦斧。
 
-## #5 深红斧
+## #4 ミスリルアクス
 
 **名称**
 
-深红斧
+ミスリルアクス
 
 **说明**
 
-染成深红色的战斧。
+魔法の金属ミスリルで作られた斧。
 
-## #6 魔斧癸干忒斯
+## #5 クリムゾンアクス
 
 **名称**
 
-魔斧癸干忒斯
+クリムゾンアクス
 
 **说明**
 
-巨人族的英雄使用的重斧。
+真紅に染め上げられた戦斧。
 
-## #7 拳套
+## #6 魔斧ギガンテス
 
 **名称**
 
-拳套
+魔斧ギガンテス
 
 **说明**
 
-头部带刺的拳套。
+巨人族の英雄が使ったとされる重斧。
 
-## #8 忍爪
+## #7 セスタス
 
 **名称**
 
-忍爪
+セスタス
 
 **说明**
 
-装有四个短指的格斗武器。
+拳頭にトゲがついたグローブ。
 
-## #9 铁爪
+## #8 バグナウ
 
 **名称**
 
-铁爪
+バグナウ
 
 **说明**
 
-带有钢铁爪子的手部护甲。
+短い４本の爪が取りつけられた格闘武器。
 
-## #10 秘银爪
+## #9 アイアンクロウ
 
 **名称**
 
-秘银爪
+アイアンクロウ
 
 **说明**
 
-带有秘银爪子的手部护甲。
+鋼鉄のかぎ爪が仕込まれた手甲。
 
-## #11 龙牙
+## #10 ミスリルクロウ
 
 **名称**
 
-龙牙
+ミスリルクロウ
 
 **说明**
 
-由龙牙制成爪子的手部护甲。
+ミスリルのかぎ爪が仕込まれた手甲。
 
-## #12 魔爪索菲娅
+## #11 ドラゴンファング
 
 **名称**
 
-魔爪索菲娅
+ドラゴンファング
 
 **说明**
 
-冠有西风之名的魔法爪子。
+竜牙の拳頭をもつ手甲。
 
-## #13 短枪
+## #12 魔爪ゼファー
 
 **名称**
 
-短枪
+魔爪ゼファー
 
 **说明**
 
-强化突刺的短枪。
+西風の名を冠する魔法の爪。
 
-## #14 长枪
+## #13 スピア
 
 **名称**
 
-长枪
+スピア
 
 **说明**
 
-钢铁制的宽刃长枪。
+突きに特化させた短めの槍。
 
-## #15 斧枪
+## #14 Partisan
 
 **名称**
 
-斧枪
+Partisan
 
 **说明**
 
-装有斧头的长枪。
+幅広の刃をもった鋼鉄製の長槍。
 
-## #16 秘银枪
+## #15 ハルバード
 
 **名称**
 
-秘银枪
+ハルバード
 
 **说明**
 
-用魔法金属秘银制成的长枪。
+穂先に斧頭の取りつけられた槍。
 
-## #17 圣枪
+## #16 ミスリルスピア
 
 **名称**
 
-圣枪
+ミスリルスピア
 
 **说明**
 
-接受神之祝福的白色圣洁之枪。
+魔法の金属ミスリルで作られた長槍。
 
-## #18 魔枪基布尔格
+## #17 ホーリーランス
 
 **名称**
 
-魔枪基布尔格
+ホーリーランス
 
 **说明**
 
-影之国传说中带有魔力的长枪。
+白き神の祝福を受けた聖なる槍。
 
-## #19 短剑
+## #18 魔槍ゲイボルグ
 
 **名称**
 
-短剑
+魔槍ゲイボルグ
 
 **说明**
 
-轻而短的剑。
+影の国に伝わる魔力を帯びた槍。
 
-## #20 长剑
+## #19 ショートソード
 
 **名称**
 
-长剑
+ショートソード
 
 **说明**
 
-锋利度极佳的战斗用剑。
+軽くて扱いやすい刀身の短い剣。
 
-## #21 弯剑
+## #20 ロングソード
 
 **名称**
 
-弯剑
+ロングソード
 
 **说明**
 
-剑身微翘的单刃剑。
+鋭い切れ味を誇る戦闘用の長剣。
 
-## #22 秘银剑
+## #21 ファルシオン
 
 **名称**
 
-秘银剑
+ファルシオン
 
 **说明**
 
-用魔法金属秘银制成的长剑。
+反りのある刀身をもつ幅広の剣。
 
-## #23 卢尼之剑
+## #22 ミスリルソード
 
 **名称**
 
-卢尼之剑
+ミスリルソード
 
 **说明**
 
-刻有卢尼文字的剑。
+魔法の金属ミスリルで作られた長剣。
 
-## #24 魔剑提尔锋
+## #23 ルーンブレード
 
 **名称**
 
-魔剑提尔锋
+ルーンブレード
 
 **说明**
 
-可以带来胜利，也可以带来灾祸的魔剑。
+刀身にルーン文字の刻まれた剣。
 
-## #25 无铭刀
+## #24 魔剣ティルヴィング
 
 **名称**
 
-无铭刀
+魔剣ティルヴィング
 
 **说明**
 
-刀身细到无法铭文的太刀。
+勝利と災厄をもたらす魔剣。
 
-## #26 斩马刀
+## #25 無銘の刀
 
 **名称**
 
-斩马刀
+無銘の刀
 
 **说明**
 
-破坏力优秀的太刀。
+銘をもたない細身の刀。
 
-## #27 虎彻
+## #26 斬馬刀
 
 **名称**
 
-虎彻
+斬馬刀
 
 **说明**
 
-名匠锻造的极其锋利的太刀。
+破壊力に優れた太刀。
 
-## #28 灵银太刀
+## #27 虎徹
 
 **名称**
 
-灵银太刀
+虎徹
 
 **说明**
 
-用魔法金属秘银制成的太刀。
+名のある刀匠に鍛えられた業物の刀。
+
+## #28 霊銀の太刀
+
+**名称**
+
+霊銀の太刀
+
+**说明**
+
+魔法の金属で作られた太刀。
 
 ## #29 七支刀
 
@@ -290,334 +290,2708 @@
 
 **说明**
 
-隐藏着破邪之力的古代太刀。
+破邪の力を秘めた古代刀。
 
-## #30 妖刀村正
-
-**名称**
-
-妖刀村正
-
-**说明**
-
-吸食剑士生命和血液的魔性太刀。
-
-## #31 短弓
+## #30 妖刀ムラマサ
 
 **名称**
 
-短弓
+妖刀ムラマサ
 
 **说明**
 
-用于狩猎的短弓。
+剣士たちの生き血を吸ってきた魔性の刀。
 
-## #32 长弓
+## #31 ショートボウ
 
 **名称**
 
-长弓
+ショートボウ
 
 **说明**
 
-威力很高的战斗用长弓。
+狩猟用に作られた短めの弓。
 
-## #33 弩
+## #32 ロングボウ
 
 **名称**
 
-弩
+ロングボウ
 
 **说明**
 
-射出的箭矢杀伤力极强的弩。
+威力を高めた戦闘用の長弓。
 
-## #34 秘银弓
+## #33 クロスボウ
 
 **名称**
 
-秘银弓
+クロスボウ
 
 **说明**
 
-用魔法金属秘银制成的弓。
+強力なバネで矢を射出する石弓。
 
-## #35 精灵弓
+## #34 ミスリルボウ
 
 **名称**
 
-精灵弓
+ミスリルボウ
 
 **说明**
 
-用生长在精灵之森的灵木制成的弓。
+魔法の金属ミスリルで作られた弓。
 
-## #36 魔弓阿尔忒弥斯
+## #35 エルブンボウ
 
 **名称**
 
-魔弓阿尔忒弥斯
+エルブンボウ
 
 **说明**
 
-冠有月亮女神之名的白银之弓。
+妖精の森に生える霊木から作られた弓。
 
-## #37 小刀
+## #36 魔弓アルテミス
 
 **名称**
 
-小刀
+魔弓アルテミス
 
 **说明**
 
-日常生活中使用的小刀。
+月の女神の名を冠する白銀の弓。
 
-## #38 匕首
+## #37 ナイフ
 
 **名称**
 
-匕首
+ナイフ
 
 **说明**
 
-战斗用的宽刃短刀。
+日常生活にも使えるナイフ。
 
-## #39 格挡匕首
+## #38 ダガー
 
 **名称**
 
-格挡匕首
+ダガー
 
 **说明**
 
-可以招架攻击的匕首。
+幅広の刀身をもつ戦闘用の短刀。
 
-## #40 秘银匕首
+## #39 マインゴーシュ
 
 **名称**
 
-秘银匕首
+マインゴーシュ
 
 **说明**
 
-用魔法金属秘银制成的匕首。
+攻撃を受け流すこともできる短剣。
 
-## #41 刺客匕首
+## #40 ミスリルナイフ
 
 **名称**
 
-刺客匕首
+ミスリルナイフ
 
 **说明**
 
-暗杀者喜欢使用的漆黑短刀。
+魔法の金属ミスリルで作られたナイフ。
 
-## #42 魔刃伏特克斯
+## #41 アサシンダガー
 
 **名称**
 
-魔刃伏特克斯
+アサシンダガー
 
 **说明**
 
-冠有龙卷之名的魔法短剑。
+暗殺者が好んで使う漆黒の短刀。
 
-## #43 锤
+## #42 魔刃ヴォーテクス
 
 **名称**
 
-锤
+魔刃ヴォーテクス
 
 **说明**
 
-打击力很高的金属制棍棒。
+竜巻の名を冠する魔法の短剣。
 
-## #44 连枷
+## #43 メイス
 
 **名称**
 
-连枷
+メイス
 
 **说明**
 
-木柄上用铁链连接铁球的打击武器。
+打撃力を高めた金属製の棍棒。
 
-## #45 战锤
+## #44 フレイル
 
 **名称**
 
-战锤
+フレイル
 
 **说明**
 
-战斗用的钢铁锤子。
+柄の先に鎖で鉄球をつないだ打撃武器。
 
-## #46 秘银锤
+## #45 ウォーハンマー
 
 **名称**
 
-秘银锤
+ウォーハンマー
 
 **说明**
 
-用魔法金属秘银制成的战锤。
+戦闘用に作られた鋼鉄のハンマー。
 
-## #47 大地破坏者
+## #46 ミスリルメイス
 
 **名称**
 
-大地破坏者
+ミスリルメイス
 
 **说明**
 
-隐藏着大地之力的魔法锤子。
+魔法の金属ミスリルで作られた戦槌。
 
-## #48 魔锤妙尔尼尔
+## #47 アースブレイカー
 
 **名称**
 
-魔锤妙尔尼尔
+アースブレイカー
 
 **说明**
 
-有着“粉碎”别名的战神用的锤子。
+大地の力を秘めた魔法のハンマー。
 
-## #49 木杖
+## #48 魔槌ミョルニル
 
 **名称**
 
-木杖
+魔槌ミョルニル
 
 **说明**
 
-用硬木制成的结实手杖。
+“打ち砕くもの”の異名をもつ戦神の槌。
 
-## #50 魔导士之杖
+## #49 ウッドスタッフ
 
 **名称**
 
-魔导士之杖
+ウッドスタッフ
 
 **说明**
 
-镶有帮助集中精神宝珠的手杖。
+樫の木で作られた堅い杖。
 
-## #51 魔力法杖
+## #50 魔道士の杖
 
 **名称**
 
-魔力法杖
+魔道士の杖
 
 **说明**
 
-用于增强魔法师魔力的银制手杖。
+精神集中を助ける宝珠のついた杖。
 
-## #52 秘银杖
+## #51 フォースワンド
 
 **名称**
 
-秘银杖
+フォースワンド
 
 **说明**
 
-用魔法金属秘银制成的手杖。
+術者の魔力を増幅させる銀製の杖。
 
-## #53 灵木杖
+## #52 ミスリルロッド
 
 **名称**
 
-灵木杖
+ミスリルロッド
 
 **说明**
 
-用槲寄生老树制成的手杖。
+魔法の金属ミスリルで作られた杖。
 
-## #54 魔杖阿佐斯
+## #53 霊木の杖
 
 **名称**
 
-魔杖阿佐斯
+霊木の杖
 
 **说明**
 
-嵌入贤者之石的魔杖。
+ヤドリギの老木から作られた杖。
 
-## #55 燧发铳
+## #54 魔杖アゾット
 
 **名称**
 
-燧发铳
+魔杖アゾット
 
 **说明**
 
-旧式打火手铳。
+賢者の石が埋め込まれた魔杖。
 
-## #56 滑膛铳
+## #55 フリントロック
 
 **名称**
 
-滑膛铳
+フリントロック
 
 **说明**
 
-分配给铳手用的步兵铳。
+火打ち式の旧式拳銃。
 
-## #57 龙骑铳
+## #56 マスケット
 
 **名称**
 
-龙骑铳
+マスケット
 
 **说明**
 
-骑兵使用的铳。
+銃士に支給される歩兵銃。
 
-## #58 灵银铳
+## #57 ドラグーン
 
 **名称**
 
-灵银铳
+ドラグーン
 
 **说明**
 
-用魔法金属秘银制成的铳。
+騎兵が使用するカービン銃。
 
-## #59 左轮手铳
+## #58 霊銀銃
 
 **名称**
 
-左轮手铳
+霊銀銃
 
 **说明**
 
-使用黑火药的左轮手铳。
+魔法の金属ミスリルの銃身をもつ銃。
 
-## #60 魔铳伊瑟布拉斯特
+## #59 ピースメイカー
 
 **名称**
 
-魔铳伊瑟布拉斯特
+ピースメイカー
 
 **说明**
 
-使用灵子替代弹药的魔法铳。
+黒色火薬を用いたリボルバー式拳銃。
 
-## #61 防爆套装
+## #60 魔銃エーテルブラスト
 
 **名称**
 
-防爆套装
+魔銃エーテルブラスト
 
 **说明**
 
-阿列克谢·彼得罗夫的盾牌
+霊子を弾丸に換えて撃ち出す魔銃。
 
-## #94 米兰达斧
+## #89 狼の爪
 
 **名称**
 
-米兰达斧
+狼の爪
 
 **说明**
 
-异常巨大的大斧。
+Multihit
+
+## #92 紅ずきんのほうちょう
+
+**名称**
+
+紅ずきんのほうちょう
+
+**说明**
+
+血塗られた包丁。即死+80%
+
+## #94 ミランダ斧
+
+**名称**
+
+ミランダ斧
+
+**说明**
+
+異様な大きさの大斧。
+
+**备注**
+
+<攻撃ID変更:243>
+
+## #101 Knight's Sword
+
+**名称**
+
+Knight's Sword
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+**备注**
+
+捨てられの森
+
+## #102 Knight's Sword+1
+
+**名称**
+
+Knight's Sword+1
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #103 Knight's Sword+2
+
+**名称**
+
+Knight's Sword+2
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #104 Knight's Sword+3
+
+**名称**
+
+Knight's Sword+3
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #105 Knight's Sword+4
+
+**名称**
+
+Knight's Sword+4
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #106 Knight's Sword+5
+
+**名称**
+
+Knight's Sword+5
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #107 Knight's Sword+6
+
+**名称**
+
+Knight's Sword+6
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #108 Knight's Sword+7
+
+**名称**
+
+Knight's Sword+7
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #109 Knight's Sword+8
+
+**名称**
+
+Knight's Sword+8
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #110 Knight's Sword+9
+
+**名称**
+
+Knight's Sword+9
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge】
+
+## #111 Knight's Sword+10
+
+**名称**
+
+Knight's Sword+10
+
+**说明**
+
+Sword favored by knights of Andor.
+【Disarm/Dislodge/Knight's Pride/Double DEF&RES】
+
+## #112 Thief's Dagger
+
+**名称**
+
+Thief's Dagger
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+**备注**
+
+下水道
+
+## #113 Thief's Dagger+1
+
+**名称**
+
+Thief's Dagger+1
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #114 Thief's Dagger+2
+
+**名称**
+
+Thief's Dagger+2
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #115 Thief's Dagger+3
+
+**名称**
+
+Thief's Dagger+3
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #116 Thief's Dagger+4
+
+**名称**
+
+Thief's Dagger+4
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #117 Thief's Dagger+5
+
+**名称**
+
+Thief's Dagger+5
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #118 Thief's Dagger+6
+
+**名称**
+
+Thief's Dagger+6
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #119 Thief's Dagger+7
+
+**名称**
+
+Thief's Dagger+7
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #120 Thief's Dagger+8
+
+**名称**
+
+Thief's Dagger+8
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #121 Thief's Dagger+9
+
+**名称**
+
+Thief's Dagger+9
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead】
+
+## #122 Thief's Dagger+10
+
+**名称**
+
+Thief's Dagger+10
+
+**说明**
+
+Weapon of thiefs, bandits, and lowborn.
+【Multistrike/Behead/Shadowmeld】
+
+## #123 Greatsword
+
+**名称**
+
+Greatsword
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+**备注**
+
+鎧を来た猫
+
+## #124 Greatsword+1
+
+**名称**
+
+Greatsword+1
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #125 Greatsword+2
+
+**名称**
+
+Greatsword+2
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #126 Greatsword+3
+
+**名称**
+
+Greatsword+3
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #127 Greatsword+4
+
+**名称**
+
+Greatsword+4
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #128 Greatsword+5
+
+**名称**
+
+Greatsword+5
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #129 Greatsword+6
+
+**名称**
+
+Greatsword+6
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #130 Greatsword+7
+
+**名称**
+
+Greatsword+7
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #131 Greatsword+8
+
+**名称**
+
+Greatsword+8
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #132 Greatsword+9
+
+**名称**
+
+Greatsword+9
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar】
+
+## #133 Greatsword+10
+
+**名称**
+
+Greatsword+10
+
+**说明**
+
+Tremendously heavy and deadly greatsword.
+【Mow Down/Berserker's Roar/Hammer/DoubleATK】
+
+## #134 Deviledge
+
+**名称**
+
+Deviledge
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+ぺろぺろちょうだい
+
+## #135 Deviledge+1
+
+**名称**
+
+Deviledge+1
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #136 Deviledge+2
+
+**名称**
+
+Deviledge+2
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #137 Deviledge+3
+
+**名称**
+
+Deviledge+3
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #138 Deviledge+4
+
+**名称**
+
+Deviledge+4
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #139 Deviledge+5
+
+**名称**
+
+Deviledge+5
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #140 Deviledge+6
+
+**名称**
+
+Deviledge+6
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #141 Deviledge+7
+
+**名称**
+
+Deviledge+7
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #142 Deviledge+8
+
+**名称**
+
+Deviledge+8
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #143 Deviledge+9
+
+**名称**
+
+Deviledge+9
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #144 Deviledge+10
+
+**名称**
+
+Deviledge+10
+
+**说明**
+
+Oriental cursed blade that erodes its owner.
+【Eight Aspects/Return of Swallow/Blink】
+
+**备注**
+
+<攻撃ID変更:154>
+
+## #145 Partisan
+
+**名称**
+
+Partisan
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+**备注**
+
+ヘルサ
+
+## #146 Partisan+1
+
+**名称**
+
+Partisan+1
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #147 Partisan+2
+
+**名称**
+
+Partisan+2
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #148 Partisan+3
+
+**名称**
+
+Partisan+3
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #149 Partisan+4
+
+**名称**
+
+Partisan+4
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #150 Partisan+5
+
+**名称**
+
+Partisan+5
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #151 Partisan+6
+
+**名称**
+
+Partisan+6
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #152 Partisan+7
+
+**名称**
+
+Partisan+7
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #153 Partisan+8
+
+**名称**
+
+Partisan+8
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #154 Partisan+9
+
+**名称**
+
+Partisan+9
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Accuracy+100%/Counter+50%/Trip/Pierce】
+
+## #155 Partisan+10
+
+**名称**
+
+Partisan+10
+
+**说明**
+
+Spear with blade attached to a broad point.
+【Acc+100%/Counter+100%/Trip/Pierce/Zex Sturm】
+
+## #156 Morgenstern
+
+**名称**
+
+Morgenstern
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋10%】
+
+**备注**
+
+<攻撃ID変更:131>
+穢れ沼
+
+## #157 Morgenstern+1
+
+**名称**
+
+Morgenstern+1
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋10%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #158 Morgenstern+2
+
+**名称**
+
+Morgenstern+2
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋10%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #159 Morgenstern+3
+
+**名称**
+
+Morgenstern+3
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋10%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #160 Morgenstern+4
+
+**名称**
+
+Morgenstern+4
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋30%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #161 Morgenstern+5
+
+**名称**
+
+Morgenstern+5
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋30%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #162 Morgenstern+6
+
+**名称**
+
+Morgenstern+6
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋30%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #163 Morgenstern+7
+
+**名称**
+
+Morgenstern+7
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋60%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #164 Morgenstern+8
+
+**名称**
+
+Morgenstern+8
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋60%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #165 Morgenstern+9
+
+**名称**
+
+Morgenstern+9
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋60%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #166 Morgenstern+10
+
+**名称**
+
+Morgenstern+10
+
+**说明**
+
+Iron ball on a chain. Hits all enemies.
+【Chakra/Rain of Blows/Stun chance＋90%】
+
+**备注**
+
+<攻撃ID変更:131>
+
+## #167 Sorcerer's Staff
+
+**名称**
+
+Sorcerer's Staff
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+**备注**
+
+魔女の家
+
+## #168 Sorcerer's Staff+1
+
+**名称**
+
+Sorcerer's Staff+1
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #169 Sorcerer's Staff+2
+
+**名称**
+
+Sorcerer's Staff+2
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #170 Sorcerer's Staff+3
+
+**名称**
+
+Sorcerer's Staff+3
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #171 Sorcerer's Staff+4
+
+**名称**
+
+Sorcerer's Staff+4
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #172 Sorcerer's Staff+5
+
+**名称**
+
+Sorcerer's Staff+5
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #173 Sorcerer's Staff+6
+
+**名称**
+
+Sorcerer's Staff+6
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #174 Sorcerer's Staff+7
+
+**名称**
+
+Sorcerer's Staff+7
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #175 Sorcerer's Staff+8
+
+**名称**
+
+Sorcerer's Staff+8
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #176 Sorcerer's Staff+9
+
+**名称**
+
+Sorcerer's Staff+9
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*1/2】
+
+## #177 Sorcerer's Staff+10
+
+**名称**
+
+Sorcerer's Staff+10
+
+**说明**
+
+Cane held by black sorcerers. A catalyst.
+【MP Costs*0】
+
+## #178 Hunter's Bow
+
+**名称**
+
+Hunter's Bow
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+5%】
+
+**备注**
+
+エリクシール
+
+## #179 Hunter's Bow+1
+
+**名称**
+
+Hunter's Bow+1
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+10%】
+
+## #180 Hunter's Bow+2
+
+**名称**
+
+Hunter's Bow+2
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+15%】
+
+## #181 Hunter's Bow+3
+
+**名称**
+
+Hunter's Bow+3
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+20%】
+
+## #182 Hunter's Bow+4
+
+**名称**
+
+Hunter's Bow+4
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+25%】
+
+## #183 Hunter's Bow+5
+
+**名称**
+
+Hunter's Bow+5
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+30%】
+
+## #184 Hunter's Bow+6
+
+**名称**
+
+Hunter's Bow+6
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+35%】
+
+## #185 Hunter's Bow+7
+
+**名称**
+
+Hunter's Bow+7
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+45%】
+
+## #186 Hunter's Bow+8
+
+**名称**
+
+Hunter's Bow+8
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+55%】
+
+## #187 Hunter's Bow+9
+
+**名称**
+
+Hunter's Bow+9
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Crit chance+65%】
+
+## #188 Hunter's Bow+10
+
+**名称**
+
+Hunter's Bow+10
+
+**说明**
+
+Widely used hunting bow.
+【Immobilize/Triple Shot/Thousand Arrows/Crit chance+85%】
+
+## #189 Butcher Greataxe
+
+**名称**
+
+Butcher Greataxe
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+30%】
+
+**备注**
+
+赤ずきんの家
+
+## #190 Butcher Greataxe+1
+
+**名称**
+
+Butcher Greataxe+1
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+35%】
+
+## #191 Butcher Greataxe+2
+
+**名称**
+
+Butcher Greataxe+2
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+40%】
+
+## #192 Butcher Greataxe+3
+
+**名称**
+
+Butcher Greataxe+3
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+45%】
+
+## #193 Butcher Greataxe+4
+
+**名称**
+
+Butcher Greataxe+4
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+50%】
+
+## #194 Butcher Greataxe+5
+
+**名称**
+
+Butcher Greataxe+5
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+55%】
+
+## #195 Butcher Greataxe+6
+
+**名称**
+
+Butcher Greataxe+6
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+60%】
+
+## #196 Butcher Greataxe+7
+
+**名称**
+
+Butcher Greataxe+7
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+65%】
+
+## #197 Butcher Greataxe+8
+
+**名称**
+
+Butcher Greataxe+8
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+70%】
+
+## #198 Butcher Greataxe+9
+
+**名称**
+
+Butcher Greataxe+9
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter Axe/Bleed chance+75%】
+
+## #199 Butcher Greataxe+10
+
+**名称**
+
+Butcher Greataxe+10
+
+**说明**
+
+Giant, wicked axe. Double damage to bleeding.
+【Chop Off/Slaughter/Gigas Guillotine/Bleed+100%】
+
+## #200 Hans' Machine Gun
+
+**名称**
+
+Hans' Machine Gun
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+1/Accuracy-40%】
+
+**备注**
+
+鉄のハンス
+
+## #201 Hans' Machine Gun+1
+
+**名称**
+
+Hans' Machine Gun+1
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+2/Accuracy-40%】
+
+## #202 Hans' Machine Gun+2
+
+**名称**
+
+Hans' Machine Gun+2
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+3/Accuracy-40%】
+
+## #203 Hans' Machine Gun+3
+
+**名称**
+
+Hans' Machine Gun+3
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+4/Accuracy-40%】
+
+## #204 Hans' Machine Gun+4
+
+**名称**
+
+Hans' Machine Gun+4
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+5/Accuracy-40%】
+
+## #205 Hans' Machine Gun+5
+
+**名称**
+
+Hans' Machine Gun+5
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+6/Accuracy-40%】
+
+## #206 Hans' Machine Gun+6
+
+**名称**
+
+Hans' Machine Gun+6
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+7/Accuracy-40%】
+
+## #207 Hans' Machine Gun+7
+
+**名称**
+
+Hans' Machine Gun+7
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+8/Accuracy-40%】
+
+## #208 Hans' Machine Gun+8
+
+**名称**
+
+Hans' Machine Gun+8
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+9/Accuracy-40%】
+
+## #209 Hans' Machine Gun+9
+
+**名称**
+
+Hans' Machine Gun+9
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Attack count+10/Accuracy-40%】
+
+## #210 Hans' Machine Gun+10
+
+**名称**
+
+Hans' Machine Gun+10
+
+**说明**
+
+Machine gun. Reinforcing unlocks its true firepower.
+【Reload/Smokescreen/Quickdraw/AC+11/Acc-50%】
+
+## #211 Storm Ruler
+
+**名称**
+
+Storm Ruler
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+ゴーテル
+
+## #212 Storm Ruler+1
+
+**名称**
+
+Storm Ruler+1
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #213 Storm Ruler+2
+
+**名称**
+
+Storm Ruler+2
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #214 Storm Ruler+3
+
+**名称**
+
+Storm Ruler+3
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #215 Storm Ruler+4
+
+**名称**
+
+Storm Ruler+4
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #216 Storm Ruler+5
+
+**名称**
+
+Storm Ruler+5
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #217 Storm Ruler+6
+
+**名称**
+
+Storm Ruler+6
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #218 Storm Ruler+7
+
+**名称**
+
+Storm Ruler+7
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #219 Storm Ruler+8
+
+**名称**
+
+Storm Ruler+8
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #220 Storm Ruler+9
+
+**名称**
+
+Storm Ruler+9
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #221 Storm Ruler+10
+
+**名称**
+
+Storm Ruler+10
+
+**说明**
+
+Wind-blessed blade that slain great demonbeast once.
+【Storm Ruler/Always hits/Preemptive more often】
+
+**备注**
+
+<攻撃ID変更:283>
+
+## #222 Andor Sword
+
+**名称**
+
+Andor Sword
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/10% Bonus Action/Evasion+10%】
+
+**备注**
+
+白雪城
+
+## #223 Andor Sword+1
+
+**名称**
+
+Andor Sword+1
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/20% Bonus Action/Evasion+10%】
+
+## #224 Andor Sword+2
+
+**名称**
+
+Andor Sword+2
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/30% Bonus Action/Evasion+10%】
+
+## #225 Andor Sword+3
+
+**名称**
+
+Andor Sword+3
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/40% Bonus Action/Evasion+10%】
+
+## #226 Andor Sword+4
+
+**名称**
+
+Andor Sword+4
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/50% Bonus Action/Evasion+10%】
+
+## #227 Andor Sword+5
+
+**名称**
+
+Andor Sword+5
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/60% Bonus Action/Evasion+10%】
+
+## #228 Andor Sword+6
+
+**名称**
+
+Andor Sword+6
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/70% Bonus Action/Evasion+10%】
+
+## #229 Andor Sword+7
+
+**名称**
+
+Andor Sword+7
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/80% Bonus Action/Evasion+10%】
+
+## #230 Andor Sword+8
+
+**名称**
+
+Andor Sword+8
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/90% Bonus Action/Evasion+10%】
+
+## #231 Andor Sword+9
+
+**名称**
+
+Andor Sword+9
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/100% Bonus Action/Evasion+10%】
+
+## #232 Andor Sword+10
+
+**名称**
+
+Andor Sword+10
+
+**说明**
+
+Sword originating from the ruined kingdom.
+【Aura Blade/Radiant Blade/100%BA/Evasion+10%】
+
+## #233 Bunker Shield
+
+**名称**
+
+Bunker Shield
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+5%】
+
+**备注**
+
+<攻撃ID変更:286>
+旧淫腐街
+
+## #234 Bunker Shield+1
+
+**名称**
+
+Bunker Shield+1
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+10%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #235 Bunker Shield+2
+
+**名称**
+
+Bunker Shield+2
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+15%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #236 Bunker Shield+3
+
+**名称**
+
+Bunker Shield+3
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+20%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #237 Bunker Shield+4
+
+**名称**
+
+Bunker Shield+4
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+25%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #238 Bunker Shield+5
+
+**名称**
+
+Bunker Shield+5
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+30%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #239 Bunker Shield+6
+
+**名称**
+
+Bunker Shield+6
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+35%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #240 Bunker Shield+7
+
+**名称**
+
+Bunker Shield+7
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+40%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #241 Bunker Shield+8
+
+**名称**
+
+Bunker Shield+8
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+45%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #242 Bunker Shield+9
+
+**名称**
+
+Bunker Shield+9
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Physical damage reduction+50%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #243 Bunker Shield+10
+
+**名称**
+
+Bunker Shield+10
+
+**说明**
+
+Combination of a wide sword and a tough shield.
+【Defense Attack/Shield Slam/PDR+50%】
+
+**备注**
+
+<攻撃ID変更:286>
+
+## #244 Shadowmoon Blade
+
+**名称**
+
+Shadowmoon Blade
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+**备注**
+
+オーエンティウス
+ぺろぺろ
+
+## #245 Shadowmoon Blade+1
+
+**名称**
+
+Shadowmoon Blade+1
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #246 Shadowmoon Blade+2
+
+**名称**
+
+Shadowmoon Blade+2
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #247 Shadowmoon Blade+3
+
+**名称**
+
+Shadowmoon Blade+3
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #248 Shadowmoon Blade+4
+
+**名称**
+
+Shadowmoon Blade+4
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #249 Shadowmoon Blade+5
+
+**名称**
+
+Shadowmoon Blade+5
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #250 Shadowmoon Blade+6
+
+**名称**
+
+Shadowmoon Blade+6
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #251 Shadowmoon Blade+7
+
+**名称**
+
+Shadowmoon Blade+7
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #252 Shadowmoon Blade+8
+
+**名称**
+
+Shadowmoon Blade+8
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #253 Shadowmoon Blade+9
+
+**名称**
+
+Shadowmoon Blade+9
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Darkness】
+
+## #254 Shadowmoon Blade+10
+
+**名称**
+
+Shadowmoon Blade+10
+
+**说明**
+
+Black blade from the small country consumed by dark.
+【Sin Break/Sin Burst/Darkness】
+
+## #255 Drake Sword
+
+**名称**
+
+Drake Sword
+
+**说明**
+
+Weapon formed from the tail of Helkaiser.
+【Burn chance+30%/Dragon Shockwave】
+
+**备注**
+
+ヘルカイザー
+
+## #256 Drake Sword+1
+
+**名称**
+
+Drake Sword+1
+
+**说明**
+
+Weapon formed from the tail of Helkaiser.
+【Burn chance+40%/Dragon Shockwave】
+
+## #257 Drake Sword+2
+
+**名称**
+
+Drake Sword+2
+
+**说明**
+
+Weapon formed from the tail of Helkaiser.
+【Burn chance+50%/Dragon Shockwave】
+
+## #258 Drake Sword+3
+
+**名称**
+
+Drake Sword+3
+
+**说明**
+
+Weapon formed from the tail of Helkaiser.
+【Burn chance+60%/Dragon Shockwave】
+
+## #259 Drake Sword+4
+
+**名称**
+
+Drake Sword+4
+
+**说明**
+
+Weapon formed from the tail of Helkaiser.
+【Burn chance+70%/Dragon Shockwave】
+
+## #260 Drake Sword+5
+
+**名称**
+
+Drake Sword+5
+
+**说明**
+
+Weapon formed from the tail of Helkaiser.
+【Burn+100%/Dragon Shockwave/Helbreath Sword】
+
+## #261 Demon's Catalyst
+
+**名称**
+
+Demon's Catalyst
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+**备注**
+
+名も無きデーモン
+
+## #262 Demon's Catalyst+1
+
+**名称**
+
+Demon's Catalyst+1
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #263 Demon's Catalyst+2
+
+**名称**
+
+Demon's Catalyst+2
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #264 Demon's Catalyst+3
+
+**名称**
+
+Demon's Catalyst+3
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #265 Demon's Catalyst+4
+
+**名称**
+
+Demon's Catalyst+4
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #266 Demon's Catalyst+5
+
+**名称**
+
+Demon's Catalyst+5
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #267 Demon's Catalyst+6
+
+**名称**
+
+Demon's Catalyst+6
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #268 Demon's Catalyst+7
+
+**名称**
+
+Demon's Catalyst+7
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #269 Demon's Catalyst+8
+
+**名称**
+
+Demon's Catalyst+8
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #270 Demon's Catalyst+9
+
+**名称**
+
+Demon's Catalyst+9
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*1,5/MP Costs*2】
+
+## #271 Demon's Catalyst+10
+
+**名称**
+
+Demon's Catalyst+10
+
+**说明**
+
+Cane of ancient demon seen as a legend.
+【Magic*2/MP Costs*3】
+
+## #272 Moonlight Greatsword
+
+**名称**
+
+Moonlight Greatsword
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+5%/Moonlight Blade】
+
+**备注**
+
+秘密の花園
+
+## #273 Moonlight Greatsword+1
+
+**名称**
+
+Moonlight Greatsword+1
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+6%/Moonlight Blade】
+
+## #274 Moonlight Greatsword+2
+
+**名称**
+
+Moonlight Greatsword+2
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+7%/Moonlight Blade】
+
+## #275 Moonlight Greatsword+3
+
+**名称**
+
+Moonlight Greatsword+3
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+8%/Moonlight Blade】
+
+## #276 Moonlight Greatsword+4
+
+**名称**
+
+Moonlight Greatsword+4
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+9%/Moonlight Blade】
+
+## #277 Moonlight Greatsword+5
+
+**名称**
+
+Moonlight Greatsword+5
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+10%/Moonlight Blade】
+
+## #278 Moonlight Greatsword+6
+
+**名称**
+
+Moonlight Greatsword+6
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+11%/Moonlight Blade】
+
+## #279 Moonlight Greatsword+7
+
+**名称**
+
+Moonlight Greatsword+7
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+12%/Moonlight Blade】
+
+## #280 Moonlight Greatsword+8
+
+**名称**
+
+Moonlight Greatsword+8
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+13%/Moonlight Blade】
+
+## #281 Moonlight Greatsword+9
+
+**名称**
+
+Moonlight Greatsword+9
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+14%/Moonlight Blade】
+
+## #282 Moonlight Greatsword+10
+
+**名称**
+
+Moonlight Greatsword+10
+
+**说明**
+
+Weapon formed from the tail of legendary dragon.
+【HP&MP Regen+15%/Moonlight Blade/Moonlight Ruin】
+
+## #283 Broken Sword
+
+**名称**
+
+Broken Sword
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+**备注**
+
+捨てられ
+
+## #284 Broken Sword+1
+
+**名称**
+
+Broken Sword+1
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #285 Broken Sword+2
+
+**名称**
+
+Broken Sword+2
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #286 Broken Sword+3
+
+**名称**
+
+Broken Sword+3
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #287 Broken Sword+4
+
+**名称**
+
+Broken Sword+4
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #288 Broken Sword+5
+
+**名称**
+
+Broken Sword+5
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #289 Broken Sword+6
+
+**名称**
+
+Broken Sword+6
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #290 Broken Sword+7
+
+**名称**
+
+Broken Sword+7
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #291 Broken Sword+8
+
+**名称**
+
+Broken Sword+8
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #292 Broken Sword+9
+
+**名称**
+
+Broken Sword+9
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation】
+
+## #293 Broken Sword+10
+
+**名称**
+
+Broken Sword+10
+
+**说明**
+
+Sword with the blade broken in the middle.
+【Self-Mutilation/Deadman's Blow】

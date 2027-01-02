@@ -1,603 +1,1372 @@
 # 防具
 
-> 来自游戏数据库（RPG Maker VX Ace）的文本字段，去除空白条目。
+> 来自 `original-data/bs1/mv-converted/*.json` 的文本字段，去除空白条目。英文名称/说明与日文残留并存，按数据原样保留。
 
-## #1 布衣
-
-**名称**
-
-布衣
-
-**说明**
-
-透气性很好的布制衣服。
-
-## #2 皮衣
+## #1 普段着
 
 **名称**
 
-皮衣
+普段着
 
 **说明**
 
-用最好的皮革制成的衣服。
+通気性の高い布の服。
 
-## #3 冒险者之服
+## #2 レザーベスト
 
 **名称**
 
-冒险者之服
+レザーベスト
 
 **说明**
 
-结实耐穿，能承受恶劣旅程的衣服。
+なめし皮で作られたベスト。
 
-## #4 皮背心
+## #3 冒険者の服
 
 **名称**
 
-皮背心
+冒険者の服
 
 **说明**
 
-用胶硬化的硬皮革背心。
+過酷な旅にも耐えられる丈夫な服。
 
-## #5 锁子甲
+## #4 ハードレザー
 
 **名称**
 
-锁子甲
+ハードレザー
 
 **说明**
 
-覆盖钢片的皮革衣物。
+にかわで固めた硬皮のベスト。
 
-## #6 布帽
+## #5 ブリガンダイン
 
 **名称**
 
-布帽
+ブリガンダイン
 
 **说明**
 
-可以保护额头的布制帽子。
+鋼板で補強したなめし皮製の服。
 
-## #7 皮帽
+## #6 バンダナ
 
 **名称**
 
-皮帽
+バンダナ
 
 **说明**
 
-可以保护额头的皮制帽子。
+額を守る布製のハチマキ。
 
-## #8 毛皮帽子
+## #7 レザーバンダナ
 
 **名称**
 
-毛皮帽子
+レザーバンダナ
 
 **说明**
 
-用毛皮制成的帽子。
+額を守る皮製のハチマキ。
 
-## #9 头巾
+## #8 毛皮の帽子
 
 **名称**
 
-头巾
+毛皮の帽子
 
 **说明**
 
-用以保护伤口和头部的厚布。
+毛皮で作られた帽子。
 
-## #10 羽毛帽
+## #9 ターバン
 
 **名称**
 
-羽毛帽
+ターバン
 
 **说明**
 
-装饰有极乐鸟羽毛的时尚帽子。
+重ねて巻きつけて頭を守る厚手の布。
 
-## #11 棉长袍
+## #10 羽根付き帽子
 
 **名称**
 
-棉长袍
+羽根付き帽子
 
 **说明**
 
-用木棉制成的厚长袍。
+極楽鳥の羽がついたオシャレな帽子。
 
-## #12 丝绸斗篷
+## #11 木綿のローブ
 
 **名称**
 
-丝绸斗篷
+木綿のローブ
 
 **说明**
 
-用上等丝绸制成的披风。
+木綿で作られた厚手のローブ。
 
-## #13 术士长袍
+## #12 絹のマント
 
 **名称**
 
-术士长袍
+絹のマント
 
 **说明**
 
-长袍的内衬绣着符文。
+絹で作られた上質なマント。
 
-## #14 隐士长袍
+## #13 術士のローブ
 
 **名称**
 
-隐士长袍
+術士のローブ
 
 **说明**
 
-古代贤者穿过的长袍。
+裏地にルーン文字が刻まれたローブ。
 
-## #15 元素披风
+## #14 ハーミットローブ
 
 **名称**
 
-元素披风
+ハーミットローブ
 
 **说明**
 
-寄宿有精灵王力量的究极披风。
+古の老賢者が身につけていたローブ。
 
-## #16 铜发饰
+## #15 エレメンタルマント
 
 **名称**
 
-铜发饰
+エレメンタルマント
 
 **说明**
 
-用青铜制成的发饰。
+精霊王の力が宿る究極のマント。
 
-## #17 头箍
+## #16 銅の髪飾り
 
 **名称**
 
-头箍
+銅の髪飾り
 
 **说明**
 
-铁制的环状头饰。
+青銅で作られた髪飾り。
 
-## #18 银发饰
+## #17 サークレット
 
 **名称**
 
-银发饰
+サークレット
 
 **说明**
 
-可以增强魔力的神奇发饰。
+鉄で作られたリング状の額飾り。
 
-## #19 秘银头饰
+## #18 銀の髪飾り
 
 **名称**
 
-秘银头饰
+銀の髪飾り
 
 **说明**
 
-用魔法金属秘银制成的头饰。
+身につけた者の魔力を高める髪飾り。
 
-## #20 贤者头冠
+## #19 ミスリルサークレット
 
 **名称**
 
-贤者头冠
+ミスリルサークレット
 
 **说明**
 
-使用古代魔法文明技术制作的头饰。
+魔法の金属ミスリルで作られた額飾り。
 
-## #21 皮甲
+## #20 賢者の額冠
 
 **名称**
 
-皮甲
+賢者の額冠
 
 **说明**
 
-皮制的铠甲。
+古代魔法文明の技術で作られた額飾り。
 
-## #22 青铜胸甲
+## #21 レザーアーマー
 
 **名称**
 
-青铜胸甲
+レザーアーマー
 
 **说明**
 
-用青铜制成的劣质胸甲。
+なめし皮を重ねて組んだ鎧。
 
-## #23 铁胸甲
+## #22 ブロンズブレスト
 
 **名称**
 
-铁胸甲
+ブロンズブレスト
 
 **说明**
 
-钢板打造出的铁制胸甲。
+青銅で作られた粗末な胸当て。
 
-## #24 秘银胸甲
+## #23 アイアンブレスト
 
 **名称**
 
-秘银胸甲
+アイアンブレスト
 
 **说明**
 
-用魔法金属秘银制成的胸甲。
+鋼板から打ち出した鉄の胸当て。
 
-## #25 龙鳞胸甲
+## #24 ミスリルブレスト
 
 **名称**
 
-龙鳞胸甲
+ミスリルブレスト
 
 **说明**
 
-用龙鳞制成的胸甲。
+魔法の金属ミスリルで作られた胸当て。
 
-## #26 皮盔
+## #25 ドラゴンスケイル
 
 **名称**
 
-皮盔
+ドラゴンスケイル
 
 **说明**
 
-用皮革制成的头盔。
+竜の鱗から作られた胸当て。
 
-## #27 铜盔
+## #26 レザーキャップ
 
 **名称**
 
-铜盔
+レザーキャップ
 
 **说明**
 
-使用青铜强化的头盔。
+なめし皮で作られた帽子。
 
-## #28 铁帽
+## #27 ブロンズキャップ
 
 **名称**
 
-铁帽
+ブロンズキャップ
 
 **说明**
 
-使用铁板强化的帽子。
+青銅で補強された帽子。
 
-## #29 秘银帽
+## #28 サレット
 
 **名称**
 
-秘银帽
+サレット
 
 **说明**
 
-秘银线编织的帽子。
+鋼板を加工して作った帽子。
 
-## #30 龙皮帽
+## #29 ミスリルキャップ
 
 **名称**
 
-龙皮帽
+ミスリルキャップ
 
 **说明**
 
-用龙皮制成的帽子。
+ミスリル銀糸で編まれた帽子。
 
-## #31 锁甲
+## #30 ドラゴンスキン
 
 **名称**
 
-锁甲
+ドラゴンスキン
 
 **说明**
 
-使用铁锁链编织成的铠甲。
+竜の皮膚から作られた帽子。
 
-## #32 铁甲
+## #31 チェインメイル
 
 **名称**
 
-铁甲
+チェインメイル
 
 **说明**
 
-用钢铁制作的铠甲。
+鉄の鎖を組み上げて作った鎧。
 
-## #33 板甲
+## #32 アイアンメイル
 
 **名称**
 
-板甲
+アイアンメイル
 
 **说明**
 
-骑士穿的板甲。
+鋼鉄製の鎧。
 
-## #34 秘银铠甲
+## #33 プレートメイル
 
 **名称**
 
-秘银铠甲
+プレートメイル
 
 **说明**
 
-用魔法金属秘银制成的铠甲。
+騎士が身につける板金鎧。
 
-## #35 龙鳞铠甲
+## #34 ミスリルメイル
 
 **名称**
 
-龙鳞铠甲
+ミスリルメイル
 
 **说明**
 
-用龙鳞制成的铠甲。
+魔法の金属ミスリルで作られた鎧。
 
-## #36 链甲罩帽
+## #35 竜鱗の鎧
 
 **名称**
 
-链甲罩帽
+竜鱗の鎧
 
 **说明**
 
-用铁锁链制成的可以完全覆盖头部的帽子。
+竜の鱗から作られた鎧。
 
-## #37 铁盔
+## #36 チェインコイフ
 
 **名称**
 
-铁盔
+チェインコイフ
 
 **说明**
 
-用钢铁制成的头盔。
+頭部を覆う鉄鎖で編まれたフード。
 
-## #38 骑士盔
+## #37 アイアンヘルム
 
 **名称**
 
-骑士盔
+アイアンヘルム
 
 **说明**
 
-骑士穿着的头盔。
+鋼鉄製の兜。
 
-## #39 秘银盔
+## #38 ナイトヘルム
 
 **名称**
 
-秘银盔
+ナイトヘルム
 
 **说明**
 
-用魔法金属秘银制成的头盔。
+騎士が身につける装飾された兜。
 
-## #40 龙鳞盔
+## #39 ミスリルヘルム
 
 **名称**
 
-龙鳞盔
+ミスリルヘルム
 
 **说明**
 
-用龙鳞制成的头盔。
+魔法の金属ミスリルで作られた兜。
 
-## #41 小圆盾
+## #40 竜鱗の兜
 
 **名称**
 
-小圆盾
+竜鱗の兜
 
 **说明**
 
-抵挡攻击的小盾。
+竜の鱗から作られた兜。
 
-## #42 圆盾
+## #41 バックラー
 
 **名称**
 
-圆盾
+バックラー
 
 **说明**
 
-用铁框强化的木质圆盾。
+攻撃を受け流すための小型盾。
 
-## #43 狼牙盾
+## #42 ラウンドシールド
 
 **名称**
 
-狼牙盾
+ラウンドシールド
 
 **说明**
 
-表面覆有攻击用尖刺的圆盾。
+鉄の枠で補強した木製の円盾。
 
-## #44 秘银盾
+## #43 スパイクシールド
 
 **名称**
 
-秘银盾
+スパイクシールド
 
 **说明**
 
-用魔法金属秘银制成的小盾。
+表面に攻撃用のトゲがついた円盾。
 
-## #45 鳞盾
+## #44 ミスリルバックラー
 
 **名称**
 
-鳞盾
+ミスリルバックラー
 
 **说明**
 
-用龙鳞制作的小盾。
+魔法の金属ミスリルで作られた小型盾。
 
-## #46 木盾
+## #45 ドラゴンバックラー
 
 **名称**
 
-木盾
+ドラゴンバックラー
 
 **说明**
 
-用硬质木材制成的盾牌。
+竜の鱗から作られた小型盾。
 
-## #47 铁盾
+## #46 ウッドシールド
 
 **名称**
 
-铁盾
+ウッドシールド
 
 **说明**
 
-用钢铁制成的盾牌。
+堅木を重ね合わせて作った盾。
 
-## #48 骑士盾
+## #47 アイアンシールド
 
 **名称**
 
-骑士盾
+アイアンシールド
 
 **说明**
 
-刻有狮鹫徽章的铁制盾牌。
+鋼鉄製の盾。
 
-## #49 秘银盾牌
+## #48 ナイトシールド
 
 **名称**
 
-秘银盾牌
+ナイトシールド
 
 **说明**
 
-用魔法金属秘银制成的盾牌。
+グリフォンの紋章が刻まれた鋼の盾。
 
-## #50 龙盾
+## #49 ミスリルシールド
 
 **名称**
 
-龙盾
+ミスリルシールド
 
 **说明**
 
-用龙鳞制作的盾牌。
+魔法の金属ミスリルで作られた盾。
 
-## #51 斗神腰带
+## #59 Black Cloth
 
 **名称**
 
-斗神腰带
+Black Cloth
 
 **说明**
 
-刻有斗神名字的金属腰带。
+Gown of the undead, the black cloth.
+Without it you'll turn into black dust and vanish.
 
-## #52 皮尔斯的守护
+## #62 Red Hood
 
 **名称**
 
-皮尔斯的守护
+Red Hood
 
 **说明**
 
-可以获得皮尔斯的守护魔法。
+Precious red hood received from grandmother.
 
-## #53 翼靴
+## #77 Ring of Fragile Life
 
 **名称**
 
-翼靴
+Ring of Fragile Life
 
 **说明**
 
-寄宿有风之精灵的力量。
+Ring which snatches the vitality of the wearer
+the moment it is equipped.
 
-## #54 地之护符
+**备注**
+
+場所：聖森
+
+## #79 Life Ring
 
 **名称**
 
-地之护符
+Life Ring
 
 **说明**
 
-寄宿有地之精灵力量的护符。
+Increases MaxHP.
 
-## #55 幸运护符
+**备注**
+
+場所：プロローグ、淫腐街
+
+## #80 Ring of Enduring
 
 **名称**
 
-幸运护符
+Ring of Enduring
 
 **说明**
 
-刻有幸运女神名字的护符。
+Doubles the effectiveness of Defend.
 
-## #56 神符
+**备注**
+
+捨てられ森
+
+## #81 Ring of the Evil Eye
 
 **名称**
 
-神符
+Ring of the Evil Eye
 
 **说明**
 
-侍奉神明之人持有的护符。
+HP Regen+5%.
 
-## #57 所罗门之戒
+**备注**
+
+下水道
+
+## #82 Ring of Steel Protection
 
 **名称**
 
-所罗门之戒
+Ring of Steel Protection
 
 **说明**
 
-隐藏着魔神力量的戒指。
+Physical damage reduction+30%.
 
-## #58 武神项链
+**备注**
+
+ゴーテル
+
+## #83 Flame Stoneplate Ring
 
 **名称**
 
-武神项链
+Flame Stoneplate Ring
 
 **说明**
 
-提升持有者战斗力的魔法项链。
+Fire damage reduction+50%.
 
-## #59 狂战士的眼罩
+**备注**
+
+ヤーコプ
+
+## #84 Thunder Stoneplate Ring
 
 **名称**
 
-狂战士的眼罩
+Thunder Stoneplate Ring
 
 **说明**
 
-可以获得狂战士力量的眼罩。
+Lightning damage reduction+50%.
 
-## #60 光之护符
+**备注**
+
+ヘルサ
+
+## #85 Ice Stoneplate Ring
 
 **名称**
 
-光之护符
+Ice Stoneplate Ring
 
 **说明**
 
-寄宿有众神之王力量的护符。
+Cold damage reduction+50%.
+
+**备注**
+
+白雪の庭
+
+## #86 Spell Stoneplate Ring
+
+**名称**
+
+Spell Stoneplate Ring
+
+**说明**
+
+Increases Resistance.
+
+**备注**
+
+白雪城
+浜辺
+
+## #87 Silver Ring of Avarice
+
+**名称**
+
+Silver Ring of Avarice
+
+**说明**
+
+Doubles the Souls gained from enemies.
+
+**备注**
+
+聖森
+
+## #88 Golden Ring of Avarice
+
+**名称**
+
+Golden Ring of Avarice
+
+**说明**
+
+Doubles item droprates.
+
+**备注**
+
+聖森
+
+## #89 Poisonbite Ring
+
+**名称**
+
+Poisonbite Ring
+
+**说明**
+
+Poison resistance+100%.
+Can walk on poisonous ground.
+
+**备注**
+
+アイバーン
+
+## #90 Bloodbite Ring
+
+**名称**
+
+Bloodbite Ring
+
+**说明**
+
+HP Regen+3%. Bleed resistance+100%.
+
+**备注**
+
+ベヒモス牧場
+
+## #91 Ring of the Edge
+
+**名称**
+
+Ring of the Edge
+
+**说明**
+
+Increases Attack.
+
+**备注**
+
+ぺろぺろちょうだい
+エリクシール
+
+## #92 Safeguarding Ring
+
+**名称**
+
+Safeguarding Ring
+
+**说明**
+
+Take no extra damage from critical strikes.
+Immune to instant death.
+
+**备注**
+
+アトランティカ
+
+## #93 Hornet Ring
+
+**名称**
+
+Hornet Ring
+
+**说明**
+
+Critical strike chance+20%.
+
+**备注**
+
+ヘルサ砂漠
+
+## #94 Ring of the Wall
+
+**名称**
+
+Ring of the Wall
+
+**说明**
+
+Increases Defense.
+
+**备注**
+
+骸骨迷宮
+白雪
+
+## #95 Ring of Goddess
+
+**名称**
+
+Ring of Goddess
+
+**说明**
+
+MP Regen+5%.
+
+**备注**
+
+ゴーテルの塔
+
+## #96 Sloppy
+
+**名称**
+
+Sloppy
+
+**说明**
+
+Mysterious liquid. Increases HP.
+
+**备注**
+
+ぺろぺろちょうだい
+
+## #97 Squishy
+
+**名称**
+
+Squishy
+
+**说明**
+
+Mysterious liquid. Increases MP.
+
+**备注**
+
+ぺろぺろちょうだい
+
+## #98 Wind God's Ring
+
+**名称**
+
+Wind God's Ring
+
+**说明**
+
+Increases Speed.
+Chance to dodge attack and spell hits+10%.
+
+**备注**
+
+骸骨迷宮
+ゴーテル
+
+## #99 Sorcery Ring
+
+**名称**
+
+Sorcery Ring
+
+**说明**
+
+Increases Magic.
+
+**备注**
+
+ぺろぺろちょうだい
+穢れ沼
+
+## #100 Tyrant Ring
+
+**名称**
+
+Tyrant Ring
+
+**说明**
+
+Chance to be targeted+300%.
+
+**备注**
+
+死んだ回数30
+
+## #101 Clear Mind Ring
+
+**名称**
+
+Clear Mind Ring
+
+**说明**
+
+Confusion resistance+100%.
+
+**备注**
+
+淫腐町
+
+## #102 Twilight Ring
+
+**名称**
+
+Twilight Ring
+
+**说明**
+
+Blind chance+50%.
+Blind resistance+100%.
+
+**备注**
+
+歌う骨
+
+## #103 Lighthouse Ring
+
+**名称**
+
+Lighthouse Ring
+
+**说明**
+
+Dark damage reduction+50%.
+
+**备注**
+
+腐海
+
+## #104 Ring of Iron Maiden
+
+**名称**
+
+Ring of Iron Maiden
+
+**说明**
+
+Increases all parameters. HP Regen-20%.
+
+**备注**
+
+捨てられの森　エリザベートイベント
+
+## #105 Princess Frog's Favor
+
+**名称**
+
+Princess Frog's Favor
+
+**说明**
+
+Poison, silence, confusion, blind,
+disarm chance+50%.
+
+## #106 Little Mermaid's Favor
+
+**名称**
+
+Little Mermaid's Favor
+
+**说明**
+
+HP Regen+50%. MP Regen+50%.
+
+## #107 Snow White's Favor
+
+**名称**
+
+Snow White's Favor
+
+**说明**
+
+Physical and magical damage reduction+50%.
+Attributed damage reduction+30%.
+
+## #108 Rapunzel's Favor
+
+**名称**
+
+Rapunzel's Favor
+
+**说明**
+
+Bonus action each turn.
+Chance to evade attacks+90%.
+
+## #109 Black Ring
+
+**名称**
+
+Black Ring
+
+**说明**
+
+Burning, freeze, disarm resistance+50%.
+
+**备注**
+
+暗黒の鍾乳洞
+
+## #110 Dusk Crown Ring
+
+**名称**
+
+Dusk Crown Ring
+
+**说明**
+
+Doubles magic and mana costs.
+
+**备注**
+
+ぺろぺろ
+
+## #111 Miracle Ring
+
+**名称**
+
+Miracle Ring
+
+**说明**
+
+Doubles effectiveness of recovery.
+
+**备注**
+
+暗黒の鍾乳洞
+
+## #112 Calamity Ring
+
+**名称**
+
+Calamity Ring
+
+**说明**
+
+Doubles the damage received.
+
+**备注**
+
+カラミール
+
+## #113 Baphomet's Favor
+
+**名称**
+
+Baphomet's Favor
+
+**说明**
+
+Greatly increases all parameters, sets MP to 0.
+
+**备注**
+
+バフォ
+
+## #114 Ring of the Reaper
+
+**名称**
+
+Ring of the Reaper
+
+**说明**
+
+Multiplies Attack by 1.5.
+Chance to evade attack and spell hits-50%.
+
+**备注**
+
+暗黒の鍾乳洞
+
+## #115 Ring of Undefeatable
+
+**名称**
+
+Ring of Undefeatable
+
+**说明**
+
+Grants immunity to debuffs(but not ailments).
+
+**备注**
+
+ぺろぺろ
+
+## #116 Honeybee Ring
+
+**名称**
+
+Honeybee Ring
+
+**说明**
+
+Paralysis resistance+100%.
+Chance to dodge attack and spell hits+10%.
+
+**备注**
+
+旧淫腐街
+
+## #117 Apple Ring
+
+**名称**
+
+Apple Ring
+
+**说明**
+
+Sleep chance+50%.
+Sleep resistance+100%.
+
+**备注**
+
+アトランティカ
+
+## #118 Mageslayer's Ring
+
+**名称**
+
+Mageslayer's Ring
+
+**说明**
+
+Silence chance+50%.
+Silence resistance+100%.
+
+**备注**
+
+ピラミッド頂上
+
+## #119 Ring of the Red Mantle
+
+**名称**
+
+Ring of the Red Mantle
+
+**说明**
+
+Attack count+1.
+
+**备注**
+
+愚かな王子
+
+## #120 Sniper's Ring
+
+**名称**
+
+Sniper's Ring
+
+**说明**
+
+Accuracy+30%.
+
+**备注**
+
+淫腐街
+
+## #121 Wicked King's Ring
+
+**名称**
+
+Wicked King's Ring
+
+**说明**
+
+HP Regen+10%, MP Regen+10%.
+
+**备注**
+
+暗黒
+
+## #122 Ring of White Crow
+
+**名称**
+
+Ring of White Crow
+
+**说明**
+
+Increases Speed.
+
+**备注**
+
+旧淫腐街
+
+## #123 Dark Wood Grain Ring
+
+**名称**
+
+Dark Wood Grain Ring
+
+**说明**
+
+Special ring crafted in an Eastern land.
+Changes Evade into Acrobatics.
+
+**备注**
+
+ぺろぺろ
+
+## #124 Toto's Ring
+
+**名称**
+
+Toto's Ring
+
+**说明**
+
+Doubles the effectiveness of recovery items.
+
+**备注**
+
+捨てられ
+
+## #125 Four-leafed Clover Ring
+
+**名称**
+
+Four-leafed Clover Ring
+
+**说明**
+
+Increases Luck.
+
+**备注**
+
+ぺろぺろ
+水着イベント全て終わる
+
+## #126 Puppet's Ring
+
+**名称**
+
+Puppet's Ring
+
+**说明**
+
+Auto-combat.
+
+**备注**
+
+サバトの森庭
+
+## #127 Ring of the Strong
+
+**名称**
+
+Ring of the Strong
+
+**说明**
+
+Take damage instead of allies on low HP.
+
+**备注**
+
+サバトの森庭
+
+## #128 Cinderella's Favor
+
+**名称**
+
+Cinderella's Favor
+
+**说明**
+
+All ailment resistances+100%.
+
+## #129 Ring of Heaven
+
+**名称**
+
+Ring of Heaven
+
+**说明**
+
+Light damage reduction+50%.
+
+**备注**
+
+サバトの森庭
+
+## #130 Ring of the Good Witch
+
+**名称**
+
+Ring of the Good Witch
+
+**说明**
+
+Mana costs*3/4.
+
+**备注**
+
+サバトの森庭
+
+## #131 Leaf's Ring
+
+**名称**
+
+Leaf's Ring
+
+**说明**
+
+Chance to evade attack and spell hits+20%.
+Doubles Speed.
+
+**备注**
+
+ロストエンパイアリィフ
+これを持っていると個別ＥＤがＢＡＤＥＮＤになる。
+
+## #132 Ring of Reckless Warrior
+
+**名称**
+
+Ring of Reckless Warrior
+
+**说明**
+
+Critical strike chance+100%.
+Halves Defense and Resistance.
+
+**备注**
+
+心折れた勇者
+
+## #133 Harlot's Ring
+
+**名称**
+
+Harlot's Ring
+
+**说明**
+
+10% chance to get bonus action.
+
+**备注**
+
+マリアンナ
+
+## #134 Exorcist's Ring
+
+**名称**
+
+Exorcist's Ring
+
+**说明**
+
+All ailment resistances+20%.
+
+**备注**
+
+バフォ
+
+## #135 Ring of Unfathomable
+
+**名称**
+
+Ring of Unfathomable
+
+**说明**
+
+Critical strike chance+40%.
+
+**备注**
+
+バフォ
+
+## #136 Champion's Ring
+
+**名称**
+
+Champion's Ring
+
+**说明**
+
+Counterattack chance+10%.
+Stun resistance+100%.
+
+**备注**
+
+ベヒモス牧場
+
+## #137 Traitorous Rabbit's Ring
+
+**名称**
+
+Traitorous Rabbit's Ring
+
+**说明**
+
+Bonus action each turn.
+
+**备注**
+
+祈り主
+
+## #138 Ring of Broken Shackles
+
+**名称**
+
+Ring of Broken Shackles
+
+**说明**
+
+Doubles attack.
+Accuracy-20%.
+
+**备注**
+
+ぺろぺろちょうだい
